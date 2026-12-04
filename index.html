@@ -168,14 +168,10 @@
     document.getElementById("reader").innerHTML = "";
     estado("Solicitando acceso a la cámara...");
 
-    scanner = new Html5QrcodeScanner("reader", {
-  fps: 15,
-  qrbox: { width: 300, height: 150 },
-  rememberLastUsedCamera: true,
-  videoConstraints: {
-    facingMode: "environment",
-    focusMode: "continuous"
-  }
+   scanner = new Html5QrcodeScanner("reader", {
+  fps: 10,
+  qrbox: { width: 280, height: 120 },
+  rememberLastUsedCamera: true
 });
     });
 
